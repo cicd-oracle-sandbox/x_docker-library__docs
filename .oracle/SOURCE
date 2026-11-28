@@ -1,0 +1,4 @@
+upstream: https://github.com/docker-library/docs
+commit: 3aa7ea4c71bf7ad78f5789da50a50bc122d4726d
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
